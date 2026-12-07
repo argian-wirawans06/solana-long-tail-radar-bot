@@ -1,0 +1,1 @@
+{"description":"Radar Agent — a Telegram AI agent that watches Solana launchpad survival on CoinGecko data (Superteam Long Tail hackathon, Track B: AI Agents).","engines":{"node":">=18"},"name":"long-tail-radar-agent","private":true,"scripts":{"simulate":"node scripts/simulate.mjs","start":"node src/bot.js"},"type":"module","version":"1.0.0"}
