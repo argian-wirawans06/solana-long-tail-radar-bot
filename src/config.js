@@ -24,7 +24,7 @@ export const config = {
   telegramToken: process.env.TELEGRAM_BOT_TOKEN || '',
   coingeckoKey: process.env.COINGECKO_API_KEY || '',
   refreshMinutes: Math.max(1, Number(process.env.REFRESH_MINUTES || 30)),
-  recapUtc: process.env.RECAP_UTC || '01:00', // HH:MM, UTC — daily recap push time
+  recapUtc: process.env.RECAP_UTC || '08:00', // HH:MM, UTC — daily recap push time
   dryRun: process.env.DRY_RUN === '1',
   dataDir: process.env.DATA_DIR || join(ROOT, 'data'),
 };

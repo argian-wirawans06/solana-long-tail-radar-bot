@@ -1,5 +1,21 @@
 # BUILD LOG — Radar Agent (Long Tail Track B)
 
+## 2026-12-08 — daily recap moved to 08:00 UTC
+
+Ren's call: the recap previously fired at 01:00 UTC (= 08:00 WIB), which
+read as a Jakarta-local schedule. The product is global-facing, so the
+recap now fires at **08:00 UTC**.
+
+- `src/config.js` — `RECAP_UTC` default `01:00` → `08:00` (scheduler in
+  `bot.js` already compares `getUTCHours()/getUTCMinutes()`, so no logic
+  change was needed).
+- `.env` / `.env.example` — `RECAP_UTC=08:00`.
+- `README.md` — /subscribe row now states 08:00 UTC explicitly.
+- `data/state.json` — `lastRecapSentDate` reset to null on restart day:
+  the old 01:00 UTC fire had already marked 2026-12-08 as sent, which
+  would have suppressed the first 08:00 UTC recap until the next day
+  (0 subscribers, so no duplicate-send risk).
+
 ## 2026-12-05 — bare /score UX fix (top-survivor card instead of usage line)
 
 Confirmed by Ren's screenshot: tapping `/score` from the Telegram command

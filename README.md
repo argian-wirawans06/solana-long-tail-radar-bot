@@ -31,7 +31,7 @@ logged (visible in `/alerts`) but not pushed — alert fatigue is a product bug.
 | `/rotation` | Narrative rotation: CoinGecko categories ≥ $100M, capital flowing in / out |
 | `/recap` | Today's deterministic daily recap (generated from data, no LLM) |
 | `/alerts` | Watchlist state (band counts, last refresh) + recent band changes |
-| `/subscribe` / `/unsubscribe` | Daily recap push (at `RECAP_UTC`) + band-upgrade alerts, per chat |
+| `/subscribe` / `/unsubscribe` | Daily recap push (08:00 UTC, `RECAP_UTC`) + band-upgrade alerts, per chat |
 
 **Natural language** — plain messages are parsed too: `check ZEREBRO`,
 `how is Comedian doing`, or a bare symbol/name all return that token's score
